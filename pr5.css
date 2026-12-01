@@ -1,0 +1,42 @@
+.header{
+    background-color: lightblue;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+  
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{ 
+    display: flex;
+    align-items: center;
+    width: 20px;
+    height:auto;
+}
+
+.logo h3{
+
+    padding-left: 10px;
+    text-align: center;
+}
+
+.form-box{
+    background-color:rgb(162, 84, 84);
+    padding: 20px;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.form label{
+    display: block;
+    margin-bottom: 51px;
+}
+
+.form input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}

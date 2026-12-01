@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    margin: 10px;
+}
+header {
+    padding: 10px;
+}
+header h1 {
+    margin: 5px;
+}
+nav {
+    background-color: rgb(232, 77, 77);
+    text-align: center;
+    padding: 8px;
+}
+nav a {
+    color: black;
+    margin: 5px;
+}
+main {
+    padding: 5px;
+}
+section {
+    margin-top: 15px;
+    padding: 10px;
+}
+section h2 {
+    background-color: rgb(202, 189, 48);
+    padding: 7px;
+}
+#About img {
+    width: 100px;
+}
+table {
+    border-collapse: collapse;
+    width: 50%;
+}
+th,td {
+    border: 1px solid black;
+    padding: 7px;
+}
+th {
+    background-color: rgb(137, 148, 152);
+}
+li {
+    margin: 5px;
+}

@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #e6f3ff;
+}
+
+.register-page {
+    padding: 30px;
+}
+
+.register-box {
+    background-color: white;
+    width: 450px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.register-box h2 {
+    color: #000a0f;
+}
+
+form {
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form select {
+    width: 95%;
+    padding: 9px;
+    margin-top: 5px;
+}
+
+form input[type="submit"] {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.register-box a {
+    color: rgb(39, 39, 214);
+    text-decoration: none;
+}

@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #e6f3ff;
+}
+
+.login-page {
+    padding: 50px;
+}
+
+.login-box {
+    background-color: white;
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.login-box h2 {
+    color: #000609;
+}
+
+form {
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+form input[type="submit"] {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.login-box a {
+    color: blue;
+    text-decoration: none;
+}

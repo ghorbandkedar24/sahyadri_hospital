@@ -1,0 +1,202 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: white;
+}
+
+.header {
+    background-color: rgb(144, 217, 241);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo h3 {
+    margin-left: 10px;
+    color: #000000;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red
+}
+
+.login a {
+    text-decoration: none;
+    color: black;
+    padding: 8px;
+    margin: 3px;
+    font-weight: bold;
+}
+
+.login a:hover {
+    color: red
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+    background-color: rgb(217, 225, 225);
+}
+
+.text {
+    width: 50%;
+}
+
+.text h1 {
+    font-size: 35px;
+    color: #000000;
+}
+
+.text a {
+    display: inline-block;
+    background-color: #e73434;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.image img {
+    width: 350px;
+    height: 350px;
+    border-radius: 20;
+}
+
+.appointment {
+    padding: 30px;
+    background-color: rgb(243, 241, 241);
+}
+
+.form {
+    width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color: #f7f7f6;
+}
+
+.form p {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+form button {
+    background-color: #e73434;
+    color: rgb(0, 0, 0);
+    padding: 4px;
+    border: none;
+    margin-left: 220px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.why-us {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 10px 30px;
+    background-color: #f0f8ff;
+}
+
+.why-text {
+    width: 100%;
+    text-align: left;
+}
+
+.why-text h2 {
+    color: black;
+}
+
+.doctors {
+    padding: 20px;
+    text-align: center;
+}
+
+.doctors h2 {
+    color: red;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: white;
+    border-bottom: 1px solid black;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    border-top: 1px solid black;
+
+
+}
+
+td {
+    padding: 3px;
+    text-align: center;
+    border-bottom: 1px solid black;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+}
+
+td a {
+    color: blue;
+}
+
+
+footer {
+    background-color: rgb(184, 185, 186);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 12200px;
+    margin: auto;
+}
+
+.footer a {
+    color: black;
+}
+
+.footer h3 {
+    color: black;
+}
+
+.footer p {
+    font-size: 13px;
+}

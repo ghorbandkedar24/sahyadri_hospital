@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahyadri Hospitals</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script></head>
+
+<body>
+<header class="header">
+
+    <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkGPafmweHxfgpweRfe_ZoyGKQwTQO6igbgwr450XzMQ&s=10" alt="Logo img">
+        <h3>Sahyadri Hospitals</h3>
+    </div>
+
+    <nav>
+        <a href="#appointment">Appointment</a>
+        <a href="#why-us">Why Us?</a>
+        <a href="#doctors">Doctors</a>
+    </nav>
+
+    <div class="login">
+        <a href="register.html">REGISTER</a>
+        <a href="login.html">LOGIN</a>
+    </div>
+
+</header>
+
+<section class="intro">
+
+    <div class="text">
+        <h1>Welcome To<br>Sahyadri<br>Gastroenterology Care</h1>
+        <a href="#appointment">Connect With Our Specialists</a>
+    </div>
+
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=600" alt="Doctor">
+    </div>
+</section>
+
+<section class="appointment" id="appointment" >
+
+    <div class="form">
+        <p>Fill in your details below to book appointment</p>
+
+        <form id="appointmentForm">
+
+            <label>Full Name </label>
+            <input type="text" id="name" placeholder="enter full name">
+            <label>Age </label>
+            <input type="number" id="age" placeholder="enter age">
+            <label>Contact No.</label>
+            <input type="tel" id="contact" placeholder="enter contact number">
+            <label>Disease</label>
+            <input type="text" id="disease" placeholder="ex. acidity">
+            <label>Select Doctor</label>
+
+            <select id="doctor">
+                <option value="">Select Specialist</option>
+                <option>Dr.Sheetal Mahajani</option>
+                <option>Dr.Suhas Wagle</option>
+                <option>Dr.Radhika Chavan</option>
+            </select>
+
+            <label>Preferred Date </label>
+            <input type="date" id="date">
+            <label>Preferred Time</label>
+
+            <select id="time">
+                <option value="">Select Time</option>
+                <option>Morning(09:00AM-12:00PM)</option>
+                <option>Afternoon(12:00 PM-04:00PM)</option>
+                <option>Evening(04:00PM-08:00PM)</option>
+            </select> <br>
+            <button type="submit">Book Appointment</button>
+
+        </form>
+    </div>
+</section>
+
+<section id="why-us" class="why-us">
+
+    <div class="why-text">
+        <h2>Why Patients Choose <span>Sahyadri?</span></h2>
+        <p>Sahyadri Hospitals provides treatment and support for digestive disorders, liver disease and stomach problems.</p>
+        <ul>
+            <li>Guidance to choose the right gastroenterologist</li>
+            <li>Clear and transparent treatment plans</li>
+            <li>Complete patient support before and after treatment</li>
+        </ul>
+    </div>
+</section>
+
+<section id="doctors" class="doctors">
+
+    <h2>Our Expert Doctors</h2>
+    <table>
+        <tr>
+            <th>Doctor Name</th>
+            <th>Designation</th>
+            <th>Qualification</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>Dr.Sheetal Mahajani</td>
+            <td>Director-Hepatology</td>
+            <td>MD,DNB</td>
+            <td><a href="#appointment">Book Now</a></td>
+        </tr>
+
+        <tr>
+            <td>Dr.Suhas Wagle</td>
+            <td>Senior Consultant</td>
+            <td>MD(Medicine)</td>
+            <td><a href="#appointment">Book Now</a></td>
+        </tr>
+
+        <tr>
+            <td>Dr.Radhika Chavan</td>
+            <td>Lead Consultant</td>
+            <td>MBBS,MD</td>
+            <td><a href="#appointment">Book Now</a></td>
+        </tr>
+
+    </table>
+</section>
+
+<footer>
+
+    <div class="footer">
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#appointment">Book Appointment</a><br>
+            <a href="#doctors">Our Doctors</a><br>
+            <a href="#why-us">Why Choose Us</a>
+        </div>
+
+        <div>
+            <h3>Emergency Contact</h3>
+            <p>24/7 Helpline:+9102067215000</p>
+            <p>Address:Hudco Road,Nanded,Maharashtra</p>
+        </div>
+    </div>
+
+</footer>
+</body>
+</html>
